@@ -2,9 +2,11 @@
 
 > BIDM – Section 5 · Assignment 3 · Interactive Plotly + Streamlit dashboard, deployed from GitHub.
 
-**🔗 Live app:** _add your Streamlit Community Cloud link here after deploying_
-
-<!-- Add a screenshot after deploying: ![Dashboard](docs/screenshot.png) -->
+**🔗 Live app:** https://bidm-ecommerce-dashboard-zshqk7hz8pvzb27tokbz3v.streamlit.app/
+![Dashboard overview](docs/screenshot-1.png)
+![Charts](docs/screenshot-2.png)
+![Drill-down](docs/screenshot-3.png)
+![Payment mix and order spread](docs/screenshot-4.png)
 
 This project upgrades my **Section 3** analysis (static Matplotlib charts on the same e-commerce dataset) into a live
 business-intelligence dashboard. Instead of editing code and re-sending screenshots, a manager can now filter the data
